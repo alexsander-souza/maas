@@ -3426,7 +3426,9 @@ class TestProcessLXDResults:
         dpu = Node.objects.get(id=dpu.id)
         assert host.id == dpu.parent_id
 
-    def test_rack_change_triggers_configure_rack_controller_workflow(self, mocker):
+    def test_rack_change_triggers_configure_rack_controller_workflow(
+        self, mocker
+    ):
         rack = factory.make_RackController()
         mock_start_workflow = mocker.patch.object(
             hooks_module, "start_workflow"

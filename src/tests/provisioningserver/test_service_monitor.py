@@ -80,5 +80,3 @@ class TestGlobalServiceMonitor:
             "syslog_rack",
             "rack-controller",
         } == service_monitor._services.keys()
-
-

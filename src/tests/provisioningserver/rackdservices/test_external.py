@@ -987,4 +987,6 @@ class TestRackControllerExternalService:
         config = rack_controller._getConfiguration()
         rack_controller._maybeApplyConfiguration = Mock()
         yield rack_controller._tryUpdate(Mock())
-        rack_controller._maybeApplyConfiguration.assert_called_once_with(config)
+        rack_controller._maybeApplyConfiguration.assert_called_once_with(
+            config
+        )

@@ -526,8 +526,7 @@ class TestScriptAPI:
     def test_download_errors_on_unknown_revision(self):
         script = factory.make_Script()
         response = self.client.get(
-            self.get_script_uri(script),
-            {"op": "download", "revision": 0}
+            self.get_script_uri(script), {"op": "download", "revision": 0}
         )
         assert response.status_code == http.client.BAD_REQUEST
 
